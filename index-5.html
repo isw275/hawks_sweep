@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hawks World Cup 2026 Sweep</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#0c0c0c;--bk2:#161616;--red:#cc1525;--red2:#e81a2c;--gold:#e6b84a;--wh:#f2ede9;--mu:rgba(242,237,233,0.42);--bo:rgba(255,255,255,0.07);--bor:rgba(204,21,37,0.35);--ra:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:var(--bk);color:var(--wh);min-height:100vh}
+body::before{content:'';position:fixed;inset:0;background:repeating-linear-gradient(180deg,rgba(204,21,37,0.035) 0,rgba(204,21,37,0.035) 1px,transparent 1px,transparent 72px);pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1}
+.hero{padding:38px 20px 22px;text-align:center}
+.ey{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;color:var(--red2);margin-bottom:10px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--red2);animation:bl 1.5s ease-in-out infinite}
+@keyframes bl{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.7)}}
+.ht{font-family:'Bebas Neue',sans-serif;font-size:clamp(50px,11vw,96px);line-height:.9;letter-spacing:1px}
+.ht em{color:var(--red2);font-style:normal}
+.hs{margin-top:10px;font-size:13px;color:var(--mu)}
+.up{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:11px;color:rgba(242,237,233,0.28);border:1px solid var(--bo);border-radius:100px;padding:4px 14px}
+.tabs{display:flex;gap:6px;padding:0 16px 20px;flex-wrap:wrap;justify-content:center}
+.tab{padding:7px 16px;border-radius:100px;font-size:12px;font-weight:500;cursor:pointer;border:1px solid var(--bor);color:var(--mu);background:transparent;transition:all .15s;user-select:none;white-space:nowrap}
+.tab:hover{border-color:var(--red2);color:var(--wh)}
+.tab.active{background:var(--red);color:var(--wh);border-color:var(--red);font-weight:600}
+.ct{max-width:980px;margin:0 auto;padding:0 14px 80px}
+.pg{display:none}.pg.active{display:block}
+.sl{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--red2);padding:18px 0 10px}
+.rs{display:flex;flex-direction:column;gap:7px}
+.rc{background:var(--bk2);border:1px solid var(--bo);border-left:3px solid var(--red2);border-radius:var(--ra);padding:13px 15px}
+.rc.sw{border-left-color:var(--gold)}
+.rt{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
+.rte{display:flex;align-items:center;gap:8px}
+.rte.r{flex-direction:row-reverse;text-align:right}
+.rf{font-size:21px;flex-shrink:0}
+.rn{font-size:14px;font-weight:500}
+.ro{font-size:11px;color:var(--gold);margin-top:1px}
+.rm{text-align:center}
+.rsc{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--red2);line-height:1}
+.rst{font-size:10px;color:var(--mu);margin-top:2px}
+.rb{margin-top:9px;padding-top:9px;border-top:1px solid var(--bo);font-size:12px;color:rgba(242,237,233,0.62)}
+.rsc2{margin-bottom:3px}
+.rno{font-size:11px;color:var(--gold);font-style:italic;margin-top:5px}
+.dh{font-size:9px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--mu);padding:16px 0 5px;border-bottom:1px solid var(--bo);margin-bottom:3px}
+.dh.td{color:var(--gold)}
+.ml{display:flex;flex-direction:column;gap:2px}
+.mr{display:grid;grid-template-columns:1fr 88px 1fr;align-items:center;gap:8px;padding:8px 11px;border-radius:8px;background:rgba(255,255,255,0.03)}
+.mr.sw{background:rgba(192,24,42,0.08);border:1px solid rgba(192,24,42,0.14)}
+.mt{display:flex;align-items:center;gap:7px}
+.mt.r{flex-direction:row-reverse;text-align:right}
+.mt .fl{font-size:18px;flex-shrink:0}
+.mt .tn{font-size:13px;font-weight:500}
+.mt .ow{font-size:11px;color:var(--gold)}
+.mc{text-align:center}
+.mc .sc{font-family:'Bebas Neue',sans-serif;font-size:19px;color:var(--red2);line-height:1}
+.mc .vs{font-size:10px;color:rgba(255,255,255,0.28);letter-spacing:1px}
+.mc .tm{font-size:11px;color:var(--mu);display:block;margin-top:1px}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.gc{background:var(--bk2);border:1px solid var(--bo);border-radius:var(--ra);overflow:hidden}
+.gh{background:var(--red);padding:8px 12px;display:flex;align-items:center;gap:8px}
+.gl{font-family:'Bebas Neue',sans-serif;font-size:23px;line-height:1}
+.gd{font-size:11px;color:rgba(255,255,255,0.7)}
+.gr{display:flex;align-items:center;gap:8px;padding:6px 12px;border-bottom:1px solid var(--bo);font-size:13px}
+.gr:last-child{border-bottom:none}
+.gfl{font-size:17px;flex-shrink:0}
+.gt{flex:1}
+.go{font-size:11px;color:var(--gold);white-space:nowrap}
+.gp{font-size:13px;font-weight:600;min-width:18px;text-align:right}
+.bscr{overflow-x:auto;padding-bottom:12px}
+.brk{display:flex;min-width:860px}
+.brd{flex:1;min-width:138px}
+.brl{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--red2);text-align:center;padding:0 6px 12px}
+.brl small{display:block;color:rgba(255,255,255,0.24);font-size:8px;margin-top:2px}
+.bsl{display:flex;flex-direction:column;justify-content:space-around;flex:1}
+.bst{margin:3px 5px}
+.bcd{background:var(--bk2);border:1px solid var(--bo);border-radius:8px;overflow:hidden}
+.bcd.fin{border-color:var(--red)}
+.btm{display:flex;align-items:center;gap:6px;padding:7px 9px;font-size:12px;border-bottom:1px solid var(--bo)}
+.btm:last-child{border-bottom:none}
+.btm .bf{font-size:14px;flex-shrink:0}
+.btm .bn{flex:1;color:var(--wh)}
+.btm .bo2{font-size:10px;color:var(--gold)}
+.btm .bs{font-family:'Bebas Neue',sans-serif;font-size:16px;color:var(--red2);min-width:16px;text-align:right}
+.btbd{background:var(--bk2);border:1px dashed rgba(255,255,255,0.1);border-radius:8px;padding:13px 8px;text-align:center;font-size:11px;color:rgba(255,255,255,0.17);font-style:italic;margin:3px 5px}
+.bti{font-size:9px;color:rgba(255,255,255,0.24);text-align:center;padding:2px 6px 4px}
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(142px,1fr));gap:8px}
+.sk{background:var(--bk2);border:1px solid var(--bo);border-radius:var(--ra);padding:12px;transition:all .14s}
+.sk:hover{border-color:var(--bor);transform:translateY(-1px)}
+.sn{font-size:13px;font-weight:600;margin-bottom:8px;padding-bottom:7px;border-bottom:1px solid var(--bo)}
+.st{display:flex;align-items:center;gap:5px;font-size:12px;color:rgba(242,237,233,0.7);padding:3px 0}
+.pod{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px;margin-bottom:18px}
+.pc{background:var(--bk2);border:1px solid var(--bo);border-radius:var(--ra);padding:15px 12px;text-align:center;position:relative}
+.pc.top{border-color:var(--red);background:rgba(204,21,37,0.11)}
+.prk{position:absolute;top:8px;right:9px;font-size:9px;font-weight:700;background:var(--red);color:var(--wh);width:17px;height:17px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.pfl{font-size:32px;line-height:1;margin-bottom:6px}
+.pcn{font-size:13px;font-weight:600}
+.pow{font-size:11px;color:var(--gold);margin-top:2px}
+.pod2{font-family:'Bebas Neue',sans-serif;font-size:27px;color:var(--red2);margin-top:6px;line-height:1}
+.plb{font-size:9px;color:var(--mu)}
+.otbl{width:100%;border-collapse:collapse}
+.otbl tr{border-bottom:1px solid var(--bo)}
+.otbl tr:last-child{border-bottom:none}
+.otbl td{padding:8px 4px;font-size:13px;color:rgba(242,237,233,0.8);vertical-align:middle}
+.otbl td:last-child{text-align:right;font-weight:600;color:var(--gold)}
+.ow2{font-size:11px;color:var(--mu)}
+.cb{background:var(--bk2);border:1px solid var(--bo);border-radius:var(--ra);padding:13px;margin-bottom:11px}
+.str{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--bo);font-size:13px}
+.str:last-child{border-bottom:none}
+.stl{color:rgba(242,237,233,0.75)}
+.stv{display:flex;align-items:center;gap:6px;font-weight:600}
+.yc{display:inline-block;width:10px;height:13px;background:#f0c020;border-radius:2px;flex-shrink:0}
+.rc2{display:inline-block;width:10px;height:13px;background:var(--red2);border-radius:2px;flex-shrink:0}
+.br{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--bo)}
+.br:last-child{border-bottom:none}
+.brk2{font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--red2);width:26px;flex-shrink:0}
+.bna{font-size:14px;font-weight:500}
+.bnt{font-size:12px;color:var(--mu)}
+.bgo{margin-left:auto;font-size:11px;background:rgba(204,21,37,0.18);color:var(--red2);border:1px solid var(--bor);padding:3px 10px;border-radius:100px;white-space:nowrap}
+.ms{font-size:10px;font-weight:600;color:var(--mu);padding-bottom:5px;border-bottom:1px solid var(--bo);margin-bottom:5px}
+.src{font-size:11px;color:rgba(242,237,233,0.2);padding:7px 0}
+.ft{text-align:center;padding:26px 20px;font-size:11px;color:rgba(242,237,233,0.17);border-top:1px solid var(--bo);margin-top:38px}
+@media(max-width:480px){.rn{font-size:12px}.rf{font-size:18px}.rsc{font-size:22px}.gg{grid-template-columns:1fr 1fr}.pod{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero">
+  <div class="ey"><span class="dot"></span>Group Stage — Matchdays 1 &amp; 2 Complete</div>
+  <div class="ht"><em>Hawks</em><br>World Cup 2026<br>Sweep</div>
+  <div class="hs">USA · Mexico · Canada &nbsp;·&nbsp; 11 Jun – 19 Jul 2026 &nbsp;·&nbsp; All times AEST</div>
+  <div class="up">Updated 9:00 am AEST · Tue 24 Jun 2026</div>
+</div>
+<div class="tabs">
+  <div class="tab active" onclick="show('results',this)">Results</div>
+  <div class="tab" onclick="show('fixtures',this)">Fixtures</div>
+  <div class="tab" onclick="show('groups',this)">Groups</div>
+  <div class="tab" onclick="show('bracket',this)">Tournament Tree</div>
+  <div class="tab" onclick="show('sweep',this)">The Sweep</div>
+  <div class="tab" onclick="show('odds',this)">Favourites</div>
+  <div class="tab" onclick="show('boot',this)">Boot &amp; Cards</div>
+</div>
+<div class="ct">
+
+<!-- ═══ RESULTS ═══ -->
+<div id="results" class="pg active">
+<div class="sl">All 32 completed matches — matchdays 1 &amp; 2</div>
+<div class="rs">
+
+<!-- MATCHDAY 1 -->
+<div class="dh">Thu 11 Jun — Matchday 1</div>
+<div class="rc">
+  <div class="rt"><div class="rte"><span class="rf">🇲🇽</span><div><div class="rn">Mexico</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">2–0</div><div class="rst">FT · Group A</div></div><div class="rte r"><span class="rf">🇿🇦</span><div><div class="rn">South Africa</div><div class="ro">Issy W</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Quiñones 9' · Jiménez 67'</div><div class="rno">⚠ 3 reds — World Cup record. Sithole &amp; Zwane (Issy W) suspended next game. Source: Fox Sports, Yahoo Sports.</div></div>
+</div>
+
+<div class="dh">Fri 12 Jun — Matchday 1</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇰🇷</span><div><div class="rn">South Korea</div><div class="ro">Issy W</div></div></div><div class="rm"><div class="rsc">2–1</div><div class="rst">FT · Group A</div></div><div class="rte r"><span class="rf">🇨🇿</span><div><div class="rn">Czech Republic</div><div class="ro">Dobby</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Hwang In-Beom 67' · Oh Hyeon-Gyu 80' / Krejci 59'</div><div class="rno">Korea comeback win from 0-1. Issy W's Korea 3pts. Source: Yahoo Sports, FourFourTwo.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇨🇦</span><div><div class="rn">Canada</div><div class="ro">Jenna</div></div></div><div class="rm"><div class="rsc">1–1</div><div class="rst">FT · Group B</div></div><div class="rte r"><span class="rf">🇧🇦</span><div><div class="rn">Bosnia &amp; Herz.</div><div class="ro">Meg</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Larin 78' / Lukić 21'</div><div class="rno">Canada's first ever World Cup point. Both on 1pt. Source: FourFourTwo, SBS.</div></div>
+</div>
+
+<div class="dh">Sat 13 Jun — Matchday 1</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇺🇸</span><div><div class="rn">USA</div><div class="ro">Tia</div></div></div><div class="rm"><div class="rsc">4–1</div><div class="rst">FT · Group D</div></div><div class="rte r"><span class="rf">🇵🇾</span><div><div class="rn">Paraguay</div><div class="ro">T</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ OG Bobadilla 7' · Balogun 31' · Balogun 2nd · Reyna / Mauricio</div><div class="rno">Dominant USA. Tia's USA 3pts. T's Paraguay 0pts. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇧🇷</span><div><div class="rn">Brazil</div><div class="ro">Dobby</div></div></div><div class="rm"><div class="rsc">1–1</div><div class="rst">FT · Group C</div></div><div class="rte r"><span class="rf">🇲🇦</span><div><div class="rn">Morocco</div><div class="ro">T</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Vinicius Jr / Saibari</div><div class="rno">Morocco dominant at times. Dobby's Brazil &amp; T's Morocco 1pt each. Source: Yahoo Sports, Fox Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇨🇭</span><div><div class="rn">Switzerland</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">1–1</div><div class="rst">FT · Group B</div></div><div class="rte r"><span class="rf">🇶🇦</span><div><div class="rn">Qatar</div><div class="ro">Cami</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Embolo 17' pen / Khoukhi 90+4' (OG Muheim)</div><div class="rno">Switzerland dominated but late OG let Cami's Qatar equalise. 1pt each. Source: FourFourTwo, Fox Sports.</div></div>
+</div>
+
+<div class="dh">Sun 14 Jun — Matchday 1</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇭🇹</span><div><div class="rn">Haiti</div><div class="ro">Cami</div></div></div><div class="rm"><div class="rsc">0–1</div><div class="rst">FT · Group C</div></div><div class="rte r"><span class="rf">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span><div><div class="rn">Scotland</div><div class="ro">Brad</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ McGinn 28'</div><div class="rno">Brad's Scotland — first World Cup win since 1990! 3pts top of Group C. Cami's Haiti 0pts. Source: FourFourTwo.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇦🇺</span><div><div class="rn">Australia</div><div class="ro">Zoe</div></div></div><div class="rm"><div class="rsc">2–0</div><div class="rst">FT · Group D</div></div><div class="rte r"><span class="rf">🇹🇷</span><div><div class="rn">Türkiye</div><div class="ro">Gina</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Irankunda 27' · Metcalfe 75'</div><div class="rno">Big upset! Zoe's Australia 3pts, joint top of Group D. Gina's Türkiye 0pts. Source: FourFourTwo, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇩🇪</span><div><div class="rn">Germany</div><div class="ro">Lia</div></div></div><div class="rm"><div class="rsc">7–1</div><div class="rst">FT · Group E</div></div><div class="rte r"><span class="rf">🇨🇼</span><div><div class="rn">Curaçao</div><div class="ro">Zoe</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Nmecha · Schlotterbeck · Havertz 2 · Musiala · Brown · Undav / Comenencia (Zoe)</div><div class="rno">Statement win. Lia's Germany 3pts. Zoe's Curaçao scored but conceded 7. Source: CBS Sports, Fox Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇳🇱</span><div><div class="rn">Netherlands</div><div class="ro">Shaz</div></div></div><div class="rm"><div class="rsc">2–2</div><div class="rst">FT · Group F</div></div><div class="rte r"><span class="rf">🇯🇵</span><div><div class="rn">Japan</div><div class="ro">—</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Van Dijk · Summerville (Shaz) / Kamada · Nakamura (Japan)</div><div class="rno">Thrilling draw. Shaz's Netherlands 1pt. Source: Fox Sports, ESPN.</div></div>
+</div>
+
+<div class="dh">Mon 15 Jun — Matchday 1</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇨🇮</span><div><div class="rn">Ivory Coast</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">1–0</div><div class="rst">FT · Group E</div></div><div class="rte r"><span class="rf">🇪🇨</span><div><div class="rn">Ecuador</div><div class="ro">Laina</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Diallo 90' winner</div><div class="rno">Late heartbreaker. Laina's Ecuador 0pts. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇸🇪</span><div><div class="rn">Sweden</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">5–1</div><div class="rst">FT · Group F</div></div><div class="rte r"><span class="rf">🇹🇳</span><div><div class="rn">Tunisia</div><div class="ro">Brendan</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Ayari 7' · Isak 30' · Gyökeres 59' · Svanberg 84' · Ayari 90+6' / Rekik 43' (Brendan)</div><div class="rno">Brendan's Tunisia 0pts, manager fired after. Source: FourFourTwo, ESPN.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇪🇸</span><div><div class="rn">Spain</div><div class="ro">Ash</div></div></div><div class="rm"><div class="rsc">0–0</div><div class="rst">FT · Group H</div></div><div class="rte r"><span class="rf">🇨🇻</span><div><div class="rn">Cape Verde</div><div class="ro">Maddy</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ No goals</div><div class="rno">Biggest shock of the tournament — Ash's Spain held 0-0! Maddy's Cape Verde earn 1pt. Source: FourFourTwo, NBC News.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇧🇪</span><div><div class="rn">Belgium</div><div class="ro">Gina</div></div></div><div class="rm"><div class="rsc">1–1</div><div class="rst">FT · Group G</div></div><div class="rte r"><span class="rf">🇪🇬</span><div><div class="rn">Egypt</div><div class="ro">Shaz</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Belgium 1 / Ashour (Shaz/Egypt)</div><div class="rno">Gina's Belgium &amp; Shaz's Egypt 1pt each. Source: CBS Sports, Yahoo Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇸🇦</span><div><div class="rn">Saudi Arabia</div><div class="ro">Tia</div></div></div><div class="rm"><div class="rsc">1–1</div><div class="rst">FT · Group H</div></div><div class="rte r"><span class="rf">🇺🇾</span><div><div class="rn">Uruguay</div><div class="ro">Brookey</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Al Amri (Tia/Saudi) / Uruguay 1</div><div class="rno">Tia's Saudi Arabia &amp; Brookey's Uruguay 1pt each. Source: CBS Sports, Yahoo Sports.</div></div>
+</div>
+
+<div class="dh">Tue 16 Jun — Matchday 1</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇦🇷</span><div><div class="rn">Argentina</div><div class="ro">Issy 2</div></div></div><div class="rm"><div class="rsc">3–0</div><div class="rst">FT · Group J</div></div><div class="rte r"><span class="rf">🇩🇿</span><div><div class="rn">Algeria</div><div class="ro">Brookey</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Messi hat-trick (16 WC goals — ties Klose's all-time record)</div><div class="rno">Issy 2's Argentina 3pts. Brookey's Algeria 0pts. Messi's first WC hat-trick at age 38. Source: Fox Sports, FourFourTwo.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇮🇷</span><div><div class="rn">Iran</div><div class="ro">Lia</div></div></div><div class="rm"><div class="rsc">2–2</div><div class="rst">FT · Group G</div></div><div class="rte r"><span class="rf">🇳🇿</span><div><div class="rn">New Zealand</div><div class="ro">Brendan</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Mohebi · Rezaeian (Lia/Iran) / NZ 2</div><div class="rno">Lia's Iran &amp; Brendan's NZ 1pt each. Source: CBS Sports, Yahoo Sports.</div></div>
+</div>
+
+<div class="dh">Wed 17 Jun — Matchday 1</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇦🇹</span><div><div class="rn">Austria</div><div class="ro">Issy 2</div></div></div><div class="rm"><div class="rsc">3–1</div><div class="rst">FT · Group J</div></div><div class="rte r"><span class="rf">🇯🇴</span><div><div class="rn">Jordan</div><div class="ro">Brad</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Schmid · Arnautovic · Austria 3rd / Olwan (Brad/Jordan — Jordan's first ever WC goal!)</div><div class="rno">Issy 2's Austria 3pts. Brad's Jordan 0pts. Source: Fox Sports, NBC Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇵🇹</span><div><div class="rn">Portugal</div><div class="ro">Maddy</div></div></div><div class="rm"><div class="rsc">1–1</div><div class="rst">FT · Group K</div></div><div class="rte r"><span class="rf">🇨🇩</span><div><div class="rn">Congo DR</div><div class="ro">Jem</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Neves (Maddy/Portugal) / Wissa (Jem/Congo DR)</div><div class="rno">Maddy's Portugal 1pt. Jem's Congo DR steal a point! Source: Fox Sports, ESPN.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span><div><div class="rn">England</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">4–2</div><div class="rst">FT · Group L</div></div><div class="rte r"><span class="rf">🇭🇷</span><div><div class="rn">Croatia</div><div class="ro">Ally</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Kane 2 · Bellingham · Rashford / Baturina · Croatia 2nd</div><div class="rno">Ally's Croatia lose to England but fighting. Source: FourFourTwo, Yahoo Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇬🇭</span><div><div class="rn">Ghana</div><div class="ro">Mimi</div></div></div><div class="rm"><div class="rsc">1–0</div><div class="rst">FT · Group L</div></div><div class="rte r"><span class="rf">🇵🇦</span><div><div class="rn">Panama</div><div class="ro">Jem</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Yirenkyi 90+5'</div><div class="rno">Last-gasp winner. Mimi's Ghana 3pts. Jem's Panama 0pts. Source: FourFourTwo, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇺🇿</span><div><div class="rn">Uzbekistan</div><div class="ro">Ash</div></div></div><div class="rm"><div class="rsc">1–3</div><div class="rst">FT · Group K</div></div><div class="rte r"><span class="rf">🇨🇴</span><div><div class="rn">Colombia</div><div class="ro">Mimi</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Fayzullaev (Ash — Uzbekistan's first ever WC goal!) / Muñoz · Díaz · Campaz (Mimi)</div><div class="rno">Mimi's Colombia 3pts top of Group K. Ash's Uzbekistan 0pts. Source: CBS Sports, KUTV.</div></div>
+</div>
+
+<!-- MATCHDAY 2 -->
+<div class="dh">Thu 18 Jun — Matchday 2</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇨🇿</span><div><div class="rn">Czech Republic</div><div class="ro">Dobby</div></div></div><div class="rm"><div class="rsc">1–1</div><div class="rst">FT · Group A</div></div><div class="rte r"><span class="rf">🇿🇦</span><div><div class="rn">South Africa</div><div class="ro">Issy W</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Sadílek 6' / Mokoena pen 83'</div><div class="rno">Late penalty rescue for Issy W's South Africa. Both on 1pt. Source: FIFA.com, Fox Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇨🇭</span><div><div class="rn">Switzerland</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">4–1</div><div class="rst">FT · Group B</div></div><div class="rte r"><span class="rf">🇧🇦</span><div><div class="rn">Bosnia &amp; Herz.</div><div class="ro">Meg</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Manzambi 2 · Vargas · Xhaka pen / Mahmić</div><div class="rno">Subs ran riot late. Meg's Bosnia drop to danger with 1pt. Source: FourFourTwo, Yahoo Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇨🇦</span><div><div class="rn">Canada</div><div class="ro">Jenna</div></div></div><div class="rm"><div class="rsc">6–0</div><div class="rst">FT · Group B</div></div><div class="rte r"><span class="rf">🇶🇦</span><div><div class="rn">Qatar</div><div class="ro">Cami</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ David hat-trick · Larin · 2 others / – (Qatar 10 men, red card)</div><div class="rno">Historic! Jenna's Canada first ever WC win, 6-0. Jonathan David hat-trick. Cami's Qatar battered. Source: FourFourTwo, ESPN.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇲🇽</span><div><div class="rn">Mexico</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">1–0</div><div class="rst">FT · Group A</div></div><div class="rte r"><span class="rf">🇰🇷</span><div><div class="rn">South Korea</div><div class="ro">Issy W</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Gutiérrez / —</div><div class="rno">Issy W's Korea beaten — drop to 2nd in Group A on 3pts. Mexico qualify. Source: Yahoo Sports, FourFourTwo.</div></div>
+</div>
+
+<div class="dh">Fri 19 Jun — Matchday 2</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span><div><div class="rn">Scotland</div><div class="ro">Brad</div></div></div><div class="rm"><div class="rsc">0–1</div><div class="rst">FT · Group C</div></div><div class="rte r"><span class="rf">🇲🇦</span><div><div class="rn">Morocco</div><div class="ro">T</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ – / Saibari 2' (T/Morocco)</div><div class="rno">Saibari scores inside 2 minutes! T's Morocco top of Group C with 4pts. Brad's Scotland 3pts needing result vs Brazil. Source: ESPN, FourFourTwo.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇧🇷</span><div><div class="rn">Brazil</div><div class="ro">Dobby</div></div></div><div class="rm"><div class="rsc">3–0</div><div class="rst">FT · Group C</div></div><div class="rte r"><span class="rf">🇭🇹</span><div><div class="rn">Haiti</div><div class="ro">Cami</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Cunha · Vinicius Jr · Brazil 3rd / – (Cami/Haiti eliminated)</div><div class="rno">Dobby's Brazil top on 4pts. Cami's Haiti eliminated. Source: CBS Sports, Fox Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇺🇸</span><div><div class="rn">USA</div><div class="ro">Tia</div></div></div><div class="rm"><div class="rsc">2–0</div><div class="rst">FT · Group D</div></div><div class="rte r"><span class="rf">🇦🇺</span><div><div class="rn">Australia</div><div class="ro">Zoe</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Freeman · USA 2nd / – (Zoe/Australia)</div><div class="rno">Tia's USA qualify with 6pts. Zoe's Australia stay on 3pts, still in it. Source: Yahoo Sports, CBS Sports, ESPN.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇹🇷</span><div><div class="rn">Türkiye</div><div class="ro">Gina</div></div></div><div class="rm"><div class="rsc">0–1</div><div class="rst">FT · Group D</div></div><div class="rte r"><span class="rf">🇵🇾</span><div><div class="rn">Paraguay</div><div class="ro">T</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ – / Galarza (T/Paraguay)</div><div class="rno">T's Paraguay finally get 3pts! Gina's Türkiye 0pts, effectively out. Source: Fox Sports, Yahoo Sports.</div></div>
+</div>
+
+<div class="dh">Sat 20 Jun — Matchday 2</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇩🇪</span><div><div class="rn">Germany</div><div class="ro">Lia</div></div></div><div class="rm"><div class="rsc">2–1</div><div class="rst">FT · Group E</div></div><div class="rte r"><span class="rf">🇨🇮</span><div><div class="rn">Ivory Coast</div><div class="ro">—</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Undav · Germany 2nd / Ivory Coast 1</div><div class="rno">Lia's Germany qualify with 6pts. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇪🇨</span><div><div class="rn">Ecuador</div><div class="ro">Laina</div></div></div><div class="rm"><div class="rsc">0–0</div><div class="rst">FT · Group E</div></div><div class="rte r"><span class="rf">🇨🇼</span><div><div class="rn">Curaçao</div><div class="ro">Zoe</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ No goals</div><div class="rno">Laina's Ecuador 1pt. Zoe's Curaçao 1pt. Both still looking for more. Source: Yahoo Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇳🇱</span><div><div class="rn">Netherlands</div><div class="ro">Shaz</div></div></div><div class="rm"><div class="rsc">5–1</div><div class="rst">FT · Group F</div></div><div class="rte r"><span class="rf">🇸🇪</span><div><div class="rn">Sweden</div><div class="ro">—</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Gakpo 2 · Brobbey 2 · Summerville (Shaz) / Sweden 1</div><div class="rno">Shaz's Netherlands magnificent! 4pts, top of Group F. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇯🇵</span><div><div class="rn">Japan</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">4–0</div><div class="rst">FT · Group F</div></div><div class="rte r"><span class="rf">🇹🇳</span><div><div class="rn">Tunisia</div><div class="ro">Brendan</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Japan 4 / – </div><div class="rno">Brendan's Tunisia eliminated with 0pts. Source: Yahoo Sports.</div></div>
+</div>
+
+<div class="dh">Sun 21 Jun — Matchday 2</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇧🇪</span><div><div class="rn">Belgium</div><div class="ro">Gina</div></div></div><div class="rm"><div class="rsc">0–0</div><div class="rst">FT · Group G</div></div><div class="rte r"><span class="rf">🇮🇷</span><div><div class="rn">Iran</div><div class="ro">Lia</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ No goals</div><div class="rno">Gina's Belgium &amp; Lia's Iran both on 2pts. Group G very tight. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇪🇬</span><div><div class="rn">Egypt</div><div class="ro">Shaz</div></div></div><div class="rm"><div class="rsc">3–1</div><div class="rst">FT · Group G</div></div><div class="rte r"><span class="rf">🇳🇿</span><div><div class="rn">New Zealand</div><div class="ro">Brendan</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Salah 2 · Egypt 3rd / Just (Brendan/NZ)</div><div class="rno">Shaz's Egypt top of Group G with 4pts. Brendan's NZ on 1pt. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇪🇸</span><div><div class="rn">Spain</div><div class="ro">Ash</div></div></div><div class="rm"><div class="rsc">4–0</div><div class="rst">FT · Group H</div></div><div class="rte r"><span class="rf">🇸🇦</span><div><div class="rn">Saudi Arabia</div><div class="ro">Tia</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Yamal · Muñoz · Oyarzabal 2 / –</div><div class="rno">Ash's Spain bounce back emphatically with 4pts. Tia's Saudi Arabia 1pt. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇺🇾</span><div><div class="rn">Uruguay</div><div class="ro">Brookey</div></div></div><div class="rm"><div class="rsc">2–2</div><div class="rst">FT · Group H</div></div><div class="rte r"><span class="rf">🇨🇻</span><div><div class="rn">Cape Verde</div><div class="ro">Maddy</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Araújo · Uruguay 2nd / Cape Verde 2</div><div class="rno">Maddy's Cape Verde hold Uruguay! Both on 2pts, Group H wide open. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+
+<div class="dh">Mon 22 Jun — Matchday 2</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇫🇷</span><div><div class="rn">France</div><div class="ro">Meg</div></div></div><div class="rm"><div class="rsc">3–0</div><div class="rst">FT · Group I</div></div><div class="rte r"><span class="rf">🇮🇶</span><div><div class="rn">Iraq</div><div class="ro">Ally</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Mbappé · Olise · Mbappé 2nd / – (Ally/Iraq)</div><div class="rno">Meg's France qualify with 6pts. Mbappé now France's all-time WC top scorer (14 goals). Ally's Iraq eliminated. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇳🇴</span><div><div class="rn">Norway</div><div class="ro">Laina</div></div></div><div class="rm"><div class="rsc">3–2</div><div class="rst">FT · Group I</div></div><div class="rte r"><span class="rf">🇸🇳</span><div><div class="rn">Senegal</div><div class="ro">Jenna</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Haaland 2 · Ødegaard / Sarr · Jenna/Senegal 2nd</div><div class="rno">Laina's Norway qualify with 6pts. Jenna's Senegal 3pts, still in it. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇦🇷</span><div><div class="rn">Argentina</div><div class="ro">Issy 2</div></div></div><div class="rm"><div class="rsc">2–0</div><div class="rst">FT · Group J</div></div><div class="rte r"><span class="rf">🇦🇹</span><div><div class="rn">Austria</div><div class="ro">Issy 2</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Messi 2 · (Messi now breaks Klose WC record with 17 &amp; 18 goals!) / –</div><div class="rno">Issy 2 vs Issy 2! Argentina qualify with 6pts. Austria 3pts still alive. Messi makes history. Source: FourFourTwo, ESPN.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇯🇴</span><div><div class="rn">Jordan</div><div class="ro">Brad</div></div></div><div class="rm"><div class="rsc">1–2</div><div class="rst">FT · Group J</div></div><div class="rte r"><span class="rf">🇩🇿</span><div><div class="rn">Algeria</div><div class="ro">Brookey</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Jordan 1 / Gouiri · Algeria 2nd (Brookey)</div><div class="rno">Brookey's Algeria stay alive with 3pts! Brad's Jordan eliminated with 0pts. Source: Fox Sports, Yahoo Sports.</div></div>
+</div>
+
+<div class="dh">Tue 23 Jun — Matchday 2</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇵🇹</span><div><div class="rn">Portugal</div><div class="ro">Maddy</div></div></div><div class="rm"><div class="rsc">5–0</div><div class="rst">FT · Group K</div></div><div class="rte r"><span class="rf">🇺🇿</span><div><div class="rn">Uzbekistan</div><div class="ro">Ash</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Ronaldo 2 · Portugal 3 more / – (Ash/Uzbekistan)</div><div class="rno">Maddy's Portugal qualify with 4pts. Ronaldo brace! Ash's Uzbekistan eliminated. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇨🇴</span><div><div class="rn">Colombia</div><div class="ro">Mimi</div></div></div><div class="rm"><div class="rsc">1–0</div><div class="rst">FT · Group K</div></div><div class="rte r"><span class="rf">🇨🇩</span><div><div class="rn">Congo DR</div><div class="ro">Jem</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ Colombia 1 / – (Jem/Congo DR)</div><div class="rno">Mimi's Colombia qualify with 6pts. Jem's Congo DR 1pt, just alive on 3rd-place spots. Source: Yahoo Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span><div><div class="rn">England</div><div class="ro">—</div></div></div><div class="rm"><div class="rsc">0–0</div><div class="rst">FT · Group L</div></div><div class="rte r"><span class="rf">🇬🇭</span><div><div class="rn">Ghana</div><div class="ro">Mimi</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ No goals</div><div class="rno">Mimi's Ghana earn 4pts — great position! England 4pts. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+<div class="rc sw">
+  <div class="rt"><div class="rte"><span class="rf">🇵🇦</span><div><div class="rn">Panama</div><div class="ro">Jem</div></div></div><div class="rm"><div class="rsc">0–1</div><div class="rst">FT · Group L</div></div><div class="rte r"><span class="rf">🇭🇷</span><div><div class="rn">Croatia</div><div class="ro">Ally</div></div></div></div>
+  <div class="rb"><div class="rsc2">⚽ – / Budimir (Ally/Croatia)</div><div class="rno">Ally's Croatia get 3pts and are alive! Jem's Panama eliminated with 0pts. Source: Yahoo Sports, CBS Sports.</div></div>
+</div>
+
+</div>
+<div class="src">Sources: Yahoo Sports · CBS Sports · ESPN · Fox Sports · FourFourTwo · NBC Sports · FIFA.com · KUTV · Updated 9am AEST Tue 24 Jun 2026</div>
+</div>
+
+<!-- ═══ FIXTURES ═══ -->
+<div id="fixtures" class="pg">
+<div class="sl">Matchday 3 — group deciders · All times AEST</div>
+<div class="ml">
+<div class="dh td">Today — Tue 24 Jun AEST</div>
+<div class="mr sw"><div class="mt"><span class="fl">🇨🇭</span><div><div class="tn">Switzerland</div><div class="ow">—</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">5:00 am · Grp B</span></div><div class="mt r"><div><div class="tn">Canada</div><div class="ow">Jenna</div></div><span class="fl">🇨🇦</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇧🇦</span><div><div class="tn">Bosnia &amp; Herz.</div><div class="ow">Meg</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">5:00 am · Grp B</span></div><div class="mt r"><div><div class="tn">Qatar</div><div class="ow">Cami</div></div><span class="fl">🇶🇦</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span><div><div class="tn">Scotland</div><div class="ow">Brad</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">8:00 am · Grp C</span></div><div class="mt r"><div><div class="tn">Brazil</div><div class="ow">Dobby</div></div><span class="fl">🇧🇷</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇲🇦</span><div><div class="tn">Morocco</div><div class="ow">T</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">8:00 am · Grp C</span></div><div class="mt r"><div><div class="tn">Haiti</div><div class="ow">Cami</div></div><span class="fl">🇭🇹</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇨🇿</span><div><div class="tn">Czech Republic</div><div class="ow">Dobby</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">11:00 am · Grp A</span></div><div class="mt r"><div><div class="tn">Mexico</div><div class="ow">—</div></div><span class="fl">🇲🇽</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇿🇦</span><div><div class="tn">South Africa</div><div class="ow">Issy W</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">11:00 am · Grp A</span></div><div class="mt r"><div><div class="tn">South Korea</div><div class="ow">Issy W</div></div><span class="fl">🇰🇷</span></div></div>
+
+<div class="dh">Wed 25 Jun</div>
+<div class="mr sw"><div class="mt"><span class="fl">🇩🇪</span><div><div class="tn">Germany</div><div class="ow">Lia</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">6:00 am · Grp E</span></div><div class="mt r"><div><div class="tn">Ecuador</div><div class="ow">Laina</div></div><span class="fl">🇪🇨</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇨🇮</span><div><div class="tn">Ivory Coast</div><div class="ow">—</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">6:00 am · Grp E</span></div><div class="mt r"><div><div class="tn">Curaçao</div><div class="ow">Zoe</div></div><span class="fl">🇨🇼</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇯🇵</span><div><div class="tn">Japan</div><div class="ow">—</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">9:00 am · Grp F</span></div><div class="mt r"><div><div class="tn">Sweden</div><div class="ow">—</div></div><span class="fl">🇸🇪</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇹🇳</span><div><div class="tn">Tunisia</div><div class="ow">Brendan</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">9:00 am · Grp F</span></div><div class="mt r"><div><div class="tn">Netherlands</div><div class="ow">Shaz</div></div><span class="fl">🇳🇱</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇹🇷</span><div><div class="tn">Türkiye</div><div class="ow">Gina</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">12:00 pm · Grp D</span></div><div class="mt r"><div><div class="tn">USA</div><div class="ow">Tia</div></div><span class="fl">🇺🇸</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇵🇾</span><div><div class="tn">Paraguay</div><div class="ow">T</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">12:00 pm · Grp D</span></div><div class="mt r"><div><div class="tn">Australia</div><div class="ow">Zoe</div></div><span class="fl">🇦🇺</span></div></div>
+
+<div class="dh">Thu 26 Jun</div>
+<div class="mr sw"><div class="mt"><span class="fl">🇧🇪</span><div><div class="tn">Belgium</div><div class="ow">Gina</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">1:00 pm · Grp G</span></div><div class="mt r"><div><div class="tn">New Zealand</div><div class="ow">Brendan</div></div><span class="fl">🇳🇿</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇪🇬</span><div><div class="tn">Egypt</div><div class="ow">Shaz</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">1:00 pm · Grp G</span></div><div class="mt r"><div><div class="tn">Iran</div><div class="ow">Lia</div></div><span class="fl">🇮🇷</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇨🇻</span><div><div class="tn">Cape Verde</div><div class="ow">Maddy</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">10:00 am · Grp H</span></div><div class="mt r"><div><div class="tn">Saudi Arabia</div><div class="ow">Tia</div></div><span class="fl">🇸🇦</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇺🇾</span><div><div class="tn">Uruguay</div><div class="ow">Brookey</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">10:00 am · Grp H</span></div><div class="mt r"><div><div class="tn">Spain</div><div class="ow">Ash</div></div><span class="fl">🇪🇸</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇫🇷</span><div><div class="tn">France</div><div class="ow">Meg</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">5:00 am · Grp I</span></div><div class="mt r"><div><div class="tn">Norway</div><div class="ow">Laina</div></div><span class="fl">🇳🇴</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇮🇶</span><div><div class="tn">Iraq</div><div class="ow">Ally</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">5:00 am · Grp I</span></div><div class="mt r"><div><div class="tn">Senegal</div><div class="ow">Jenna</div></div><span class="fl">🇸🇳</span></div></div>
+
+<div class="dh">Fri 27 Jun — final group games</div>
+<div class="mr sw"><div class="mt"><span class="fl">🇦🇱</span><div><div class="tn">Algeria</div><div class="ow">Brookey</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">12:00 pm · Grp J</span></div><div class="mt r"><div><div class="tn">Austria</div><div class="ow">Issy 2</div></div><span class="fl">🇦🇹</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇯🇴</span><div><div class="tn">Jordan</div><div class="ow">Brad</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">12:00 pm · Grp J</span></div><div class="mt r"><div><div class="tn">Argentina</div><div class="ow">Issy 2</div></div><span class="fl">🇦🇷</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇨🇴</span><div><div class="tn">Colombia</div><div class="ow">Mimi</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">9:30 am · Grp K</span></div><div class="mt r"><div><div class="tn">Portugal</div><div class="ow">Maddy</div></div><span class="fl">🇵🇹</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇨🇩</span><div><div class="tn">Congo DR</div><div class="ow">Jem</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">9:30 am · Grp K</span></div><div class="mt r"><div><div class="tn">Uzbekistan</div><div class="ow">Ash</div></div><span class="fl">🇺🇿</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span><div><div class="tn">England</div><div class="ow">—</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">7:00 am · Grp L</span></div><div class="mt r"><div><div class="tn">Panama</div><div class="ow">Jem</div></div><span class="fl">🇵🇦</span></div></div>
+<div class="mr sw"><div class="mt"><span class="fl">🇭🇷</span><div><div class="tn">Croatia</div><div class="ow">Ally</div></div></div><div class="mc"><div class="vs">vs</div><span class="tm">7:00 am · Grp L</span></div><div class="mt r"><div><div class="tn">Ghana</div><div class="ow">Mimi</div></div><span class="fl">🇬🇭</span></div></div>
+<div class="dh" style="color:rgba(255,255,255,0.2)">Round of 32 begins 28 Jun · Final 19 Jul</div>
+</div>
+</div>
+
+<!-- ═══ GROUPS ═══ -->
+<div id="groups" class="pg">
+<div class="sl">Standings after matchday 2 — sweep owner in gold · pts shown</div>
+<div class="gg">
+<div class="gc"><div class="gh"><div class="gl">A</div><div class="gd">Mexico/Korea/S.Africa/Czech</div></div><div>
+  <div class="gr"><span class="gfl">🇲🇽</span><span class="gt">Mexico</span><span class="go">—</span><span class="gp">6</span></div>
+  <div class="gr"><span class="gfl">🇰🇷</span><span class="gt">South Korea</span><span class="go">Issy W</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇨🇿</span><span class="gt">Czech Republic</span><span class="go">Dobby</span><span class="gp">1</span></div>
+  <div class="gr"><span class="gfl">🇿🇦</span><span class="gt">South Africa</span><span class="go">Issy W</span><span class="gp">1</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">B</div><div class="gd">Canada/Bosnia/Qatar/Switz.</div></div><div>
+  <div class="gr"><span class="gfl">🇨🇭</span><span class="gt">Switzerland</span><span class="go">—</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇨🇦</span><span class="gt">Canada</span><span class="go">Jenna</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇧🇦</span><span class="gt">Bosnia &amp; Herz.</span><span class="go">Meg</span><span class="gp">1</span></div>
+  <div class="gr"><span class="gfl">🇶🇦</span><span class="gt">Qatar</span><span class="go">Cami</span><span class="gp">1</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">C</div><div class="gd">Brazil/Morocco/Haiti/Scotland</div></div><div>
+  <div class="gr"><span class="gfl">🇧🇷</span><span class="gt">Brazil</span><span class="go">Dobby</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇲🇦</span><span class="gt">Morocco</span><span class="go">T</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span><span class="gt">Scotland</span><span class="go">Brad</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇭🇹</span><span class="gt">Haiti</span><span class="go">Cami</span><span class="gp">0</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">D</div><div class="gd">USA/Paraguay/Australia/Türkiye</div></div><div>
+  <div class="gr"><span class="gfl">🇺🇸</span><span class="gt">United States</span><span class="go">Tia</span><span class="gp">6</span></div>
+  <div class="gr"><span class="gfl">🇦🇺</span><span class="gt">Australia</span><span class="go">Zoe</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇵🇾</span><span class="gt">Paraguay</span><span class="go">T</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇹🇷</span><span class="gt">Türkiye</span><span class="go">Gina</span><span class="gp">0</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">E</div><div class="gd">Germany/Curaçao/Ivory C/Ecuador</div></div><div>
+  <div class="gr"><span class="gfl">🇩🇪</span><span class="gt">Germany</span><span class="go">Lia</span><span class="gp">6</span></div>
+  <div class="gr"><span class="gfl">🇨🇮</span><span class="gt">Ivory Coast</span><span class="go">—</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇪🇨</span><span class="gt">Ecuador</span><span class="go">Laina</span><span class="gp">1</span></div>
+  <div class="gr"><span class="gfl">🇨🇼</span><span class="gt">Curaçao</span><span class="go">Zoe</span><span class="gp">1</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">F</div><div class="gd">Netherlands/Japan/Sweden/Tunisia</div></div><div>
+  <div class="gr"><span class="gfl">🇳🇱</span><span class="gt">Netherlands</span><span class="go">Shaz</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇯🇵</span><span class="gt">Japan</span><span class="go">—</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇸🇪</span><span class="gt">Sweden</span><span class="go">—</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇹🇳</span><span class="gt">Tunisia</span><span class="go">Brendan</span><span class="gp">0</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">G</div><div class="gd">Belgium/Egypt/Iran/New Zealand</div></div><div>
+  <div class="gr"><span class="gfl">🇪🇬</span><span class="gt">Egypt</span><span class="go">Shaz</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇧🇪</span><span class="gt">Belgium</span><span class="go">Gina</span><span class="gp">2</span></div>
+  <div class="gr"><span class="gfl">🇮🇷</span><span class="gt">Iran</span><span class="go">Lia</span><span class="gp">2</span></div>
+  <div class="gr"><span class="gfl">🇳🇿</span><span class="gt">New Zealand</span><span class="go">Brendan</span><span class="gp">1</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">H</div><div class="gd">Spain/Cape Verde/Saudi/Uruguay</div></div><div>
+  <div class="gr"><span class="gfl">🇪🇸</span><span class="gt">Spain</span><span class="go">Ash</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇺🇾</span><span class="gt">Uruguay</span><span class="go">Brookey</span><span class="gp">2</span></div>
+  <div class="gr"><span class="gfl">🇨🇻</span><span class="gt">Cape Verde</span><span class="go">Maddy</span><span class="gp">2</span></div>
+  <div class="gr"><span class="gfl">🇸🇦</span><span class="gt">Saudi Arabia</span><span class="go">Tia</span><span class="gp">1</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">I</div><div class="gd">France/Senegal/Iraq/Norway</div></div><div>
+  <div class="gr"><span class="gfl">🇫🇷</span><span class="gt">France</span><span class="go">Meg</span><span class="gp">6</span></div>
+  <div class="gr"><span class="gfl">🇳🇴</span><span class="gt">Norway</span><span class="go">Laina</span><span class="gp">6</span></div>
+  <div class="gr"><span class="gfl">🇸🇳</span><span class="gt">Senegal</span><span class="go">Jenna</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇮🇶</span><span class="gt">Iraq</span><span class="go">Ally</span><span class="gp">0</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">J</div><div class="gd">Argentina/Algeria/Austria/Jordan</div></div><div>
+  <div class="gr"><span class="gfl">🇦🇷</span><span class="gt">Argentina</span><span class="go">Issy 2</span><span class="gp">6</span></div>
+  <div class="gr"><span class="gfl">🇦🇹</span><span class="gt">Austria</span><span class="go">Issy 2</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇩🇿</span><span class="gt">Algeria</span><span class="go">Brookey</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇯🇴</span><span class="gt">Jordan</span><span class="go">Brad</span><span class="gp">0</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">K</div><div class="gd">Portugal/Congo DR/Uzbek/Colombia</div></div><div>
+  <div class="gr"><span class="gfl">🇨🇴</span><span class="gt">Colombia</span><span class="go">Mimi</span><span class="gp">6</span></div>
+  <div class="gr"><span class="gfl">🇵🇹</span><span class="gt">Portugal</span><span class="go">Maddy</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇨🇩</span><span class="gt">Congo DR</span><span class="go">Jem</span><span class="gp">1</span></div>
+  <div class="gr"><span class="gfl">🇺🇿</span><span class="gt">Uzbekistan</span><span class="go">Ash</span><span class="gp">0</span></div>
+</div></div>
+<div class="gc"><div class="gh"><div class="gl">L</div><div class="gd">England/Croatia/Ghana/Panama</div></div><div>
+  <div class="gr"><span class="gfl">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span><span class="gt">England</span><span class="go">—</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇬🇭</span><span class="gt">Ghana</span><span class="go">Mimi</span><span class="gp">4</span></div>
+  <div class="gr"><span class="gfl">🇭🇷</span><span class="gt">Croatia</span><span class="go">Ally</span><span class="gp">3</span></div>
+  <div class="gr"><span class="gfl">🇵🇦</span><span class="gt">Panama</span><span class="go">Jem</span><span class="gp">0</span></div>
+</div></div>
+</div>
+</div>
+
+<!-- ═══ BRACKET ═══ -->
+<div id="bracket" class="pg">
+<div class="sl">Tournament tree — fills as teams qualify 28 Jun onwards</div>
+<div style="font-size:12px;color:rgba(242,237,233,0.27);margin-bottom:14px">R32: 28 Jun–3 Jul · R16: 4–7 Jul · QF: 9–11 Jul · SF: 14–15 Jul · Final: 19 Jul · NY/NJ</div>
+<div class="bscr"><div class="brk">
+<div class="brd"><div class="brl">Round of 32<small>28 Jun–3 Jul</small></div><div class="bsl">
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1A</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">3rd best</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">28 Jun</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1B</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2E</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">29 Jun</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1C</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2F</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">29 Jun</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1D</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2G</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">30 Jun</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1E</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2H</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">30 Jun</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1F</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2I</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">1 Jul</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1G</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2J</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">1 Jul</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1H</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2K</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">2 Jul</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1I</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2L</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">2 Jul</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1J</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2A</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">3 Jul</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1K</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">2B</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">3 Jul</div></div>
+  <div class="bst"><div class="bcd"><div class="btm"><span class="bf">–</span><span class="bn">1L</span><span class="bo2">TBD</span><span class="bs">–</span></div><div class="btm"><span class="bf">–</span><span class="bn">3rd</span><span class="bo2">TBD</span><span class="bs">–</span></div></div><div class="bti">3 Jul</div></div>
+  <div class="btbd">3rd vs 3rd · 3 Jul</div><div class="btbd">3rd vs 3rd · 3 Jul</div><div class="btbd">3rd vs 3rd · 3 Jul</div><div class="btbd">3rd vs 3rd · 3 Jul</div>
+</div></div>
+<div class="brd"><div class="brl">Round of 16<small>4–7 Jul</small></div><div class="bsl">
+  <div class="btbd">W1 vs W2</div><div class="btbd">W3 vs W4</div><div class="btbd">W5 vs W6</div><div class="btbd">W7 vs W8</div><div class="btbd">W9 vs W10</div><div class="btbd">W11 vs W12</div><div class="btbd">W13 vs W14</div><div class="btbd">W15 vs W16</div>
+</div></div>
+<div class="brd"><div class="brl">Quarter Finals<small>9–11 Jul</small></div><div class="bsl">
+  <div class="btbd">QF 1</div><div class="btbd">QF 2</div><div class="btbd">QF 3</div><div class="btbd">QF 4</div>
+</div></div>
+<div class="brd"><div class="brl">Semi Finals<small>14–15 Jul</small></div><div class="bsl">
+  <div class="btbd">SF 1</div><div class="btbd">SF 2</div>
+</div></div>
+<div class="brd"><div class="brl">Final<small>19 Jul · NY/NJ</small></div><div class="bsl" style="justify-content:center">
+  <div class="bst"><div class="bcd fin"><div class="btm"><span class="bf">🏆</span><span class="bn" style="color:var(--gold);font-weight:600">TBD</span><span class="bo2">?</span><span class="bs">–</span></div><div class="btm"><span class="bf">🏆</span><span class="bn" style="color:var(--gold);font-weight:600">TBD</span><span class="bo2">?</span><span class="bs">–</span></div></div><div class="bti" style="color:var(--gold);letter-spacing:1px">WORLD CUP FINAL · 19 JUL</div></div>
+</div></div>
+</div></div>
+</div>
+
+<!-- ═══ SWEEP ═══ -->
+<div id="sweep" class="pg">
+<div class="sl">All 22 players — two drawn teams each</div>
+<div class="sg">
+  <div class="sk"><div class="sn">Issy W</div><div class="st">🇿🇦 South Africa</div><div class="st">🇰🇷 South Korea</div></div>
+  <div class="sk"><div class="sn">Cami</div><div class="st">🇭🇹 Haiti <span style="font-size:10px;color:var(--red2)">elim.</span></div><div class="st">🇶🇦 Qatar</div></div>
+  <div class="sk"><div class="sn">Maddy</div><div class="st">🇵🇹 Portugal</div><div class="st">🇨🇻 Cape Verde</div></div>
+  <div class="sk"><div class="sn">Jem</div><div class="st">🇵🇦 Panama <span style="font-size:10px;color:var(--red2)">elim.</span></div><div class="st">🇨🇩 Congo DR</div></div>
+  <div class="sk"><div class="sn">Mimi</div><div class="st">🇨🇴 Colombia ✅</div><div class="st">🇬🇭 Ghana</div></div>
+  <div class="sk"><div class="sn">Laina</div><div class="st">🇪🇨 Ecuador</div><div class="st">🇳🇴 Norway ✅</div></div>
+  <div class="sk"><div class="sn">Shaz</div><div class="st">🇳🇱 Netherlands</div><div class="st">🇪🇬 Egypt</div></div>
+  <div class="sk"><div class="sn">Zoe</div><div class="st">🇦🇺 Australia</div><div class="st">🇨🇼 Curaçao</div></div>
+  <div class="sk"><div class="sn">Meg</div><div class="st">🇧🇦 Bosnia &amp; Herz.</div><div class="st">🇫🇷 France ✅</div></div>
+  <div class="sk"><div class="sn">Ash</div><div class="st">🇺🇿 Uzbekistan <span style="font-size:10px;color:var(--red2)">elim.</span></div><div class="st">🇪🇸 Spain</div></div>
+  <div class="sk"><div class="sn">Gina</div><div class="st">🇧🇪 Belgium</div><div class="st">🇹🇷 Türkiye <span style="font-size:10px;color:var(--red2)">elim.</span></div></div>
+  <div class="sk"><div class="sn">Issy 2</div><div class="st">🇦🇹 Austria</div><div class="st">🇦🇷 Argentina ✅</div></div>
+  <div class="sk"><div class="sn">Jenna</div><div class="st">🇸🇳 Senegal</div><div class="st">🇨🇦 Canada</div></div>
+  <div class="sk"><div class="sn">Dobby</div><div class="st">🇧🇷 Brazil</div><div class="st">🇨🇿 Czech Rep.</div></div>
+  <div class="sk"><div class="sn">Brookey</div><div class="st">🇩🇿 Algeria</div><div class="st">🇺🇾 Uruguay</div></div>
+  <div class="sk"><div class="sn">Ally</div><div class="st">🇮🇶 Iraq <span style="font-size:10px;color:var(--red2)">elim.</span></div><div class="st">🇭🇷 Croatia</div></div>
+  <div class="sk"><div class="sn">T</div><div class="st">🇵🇾 Paraguay</div><div class="st">🇲🇦 Morocco</div></div>
+  <div class="sk"><div class="sn">Lia</div><div class="st">🇮🇷 Iran</div><div class="st">🇩🇪 Germany ✅</div></div>
+  <div class="sk"><div class="sn">Tia</div><div class="st">🇸🇦 Saudi Arabia</div><div class="st">🇺🇸 USA ✅</div></div>
+  <div class="sk"><div class="sn">Brendan</div><div class="st">🇹🇳 Tunisia <span style="font-size:10px;color:var(--red2)">elim.</span></div><div class="st">🇳🇿 New Zealand</div></div>
+  <div class="sk"><div class="sn">Brad</div><div class="st">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland</div><div class="st">🇯🇴 Jordan <span style="font-size:10px;color:var(--red2)">elim.</span></div></div>
+</div>
+<div class="src" style="margin-top:8px">✅ = qualified for Round of 32 · elim. = eliminated from group stage</div>
+</div>
+
+<!-- ═══ ODDS ═══ -->
+<div id="odds" class="pg">
+<div class="sl">Tournament winner favourites — updated Jun 23</div>
+<div class="pod">
+  <div class="pc top"><div class="prk">1</div><div class="pfl">🇫🇷</div><div class="pcn">France</div><div class="pow">Meg</div><div class="pod2">+400</div><div class="plb">LiveScore · joint fav</div></div>
+  <div class="pc top"><div class="prk">2</div><div class="pfl">🇪🇸</div><div class="pcn">Spain</div><div class="pow">Ash</div><div class="pod2">+400</div><div class="plb">joint fav</div></div>
+  <div class="pc"><div class="prk">3</div><div class="pfl">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div><div class="pcn">England</div><div class="pow">—</div><div class="pod2">+600</div><div class="plb">LiveScore</div></div>
+  <div class="pc"><div class="prk">4</div><div class="pfl">🇵🇹</div><div class="pcn">Portugal</div><div class="pow">Maddy</div><div class="pod2">+800</div><div class="plb">LiveScore</div></div>
+  <div class="pc"><div class="prk">5</div><div class="pfl">🇩🇪</div><div class="pcn">Germany</div><div class="pow">Lia</div><div class="pod2">+900</div><div class="plb">LiveScore</div></div>
+  <div class="pc"><div class="prk">6</div><div class="pfl">🇳🇱</div><div class="pcn">Netherlands</div><div class="pow">Shaz</div><div class="pod2">+1200</div><div class="plb">LiveScore</div></div>
+</div>
+<div class="cb"><table class="otbl">
+  <tr><td>🇫🇷 France <span class="ow2">Meg</span></td><td>+400</td></tr>
+  <tr><td>🇪🇸 Spain <span class="ow2">Ash</span></td><td>+400</td></tr>
+  <tr><td>🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</td><td>+600</td></tr>
+  <tr><td>🇵🇹 Portugal <span class="ow2">Maddy</span></td><td>+800</td></tr>
+  <tr><td>🇩🇪 Germany <span class="ow2">Lia</span></td><td>+900</td></tr>
+  <tr><td>🇳🇱 Netherlands <span class="ow2">Shaz</span></td><td>+1200</td></tr>
+  <tr><td>🇧🇷 Brazil <span class="ow2">Dobby</span></td><td>+1400</td></tr>
+  <tr><td>🇦🇷 Argentina <span class="ow2">Issy 2</span></td><td>+1600</td></tr>
+  <tr><td>🇺🇸 USA <span class="ow2">Tia</span></td><td>+2500</td></tr>
+  <tr><td>🇳🇴 Norway <span class="ow2">Laina</span></td><td>+2500</td></tr>
+  <tr><td>🇲🇦 Morocco <span class="ow2">T</span></td><td>+4000</td></tr>
+  <tr><td>🇨🇴 Colombia <span class="ow2">Mimi</span></td><td>+4000</td></tr>
+  <tr><td>🇨🇦 Canada <span class="ow2">Jenna</span></td><td>+5000</td></tr>
+  <tr><td>🇸🇳 Senegal <span class="ow2">Jenna</span></td><td>+8000</td></tr>
+  <tr><td>🇦🇺 Australia <span class="ow2">Zoe</span></td><td>+10000</td></tr>
+  <tr><td>🇺🇾 Uruguay <span class="ow2">Brookey</span></td><td>+6000</td></tr>
+  <tr><td>🇨🇻 Cape Verde <span class="ow2">Maddy</span></td><td>+15000</td></tr>
+  <tr><td>🇸🇰 Scotland <span class="ow2">Brad</span></td><td>+20000</td></tr>
+  <tr><td>🇭🇷 Croatia <span class="ow2">Ally</span></td><td>+15000</td></tr>
+  <tr><td>🇬🇭 Ghana <span class="ow2">Mimi</span></td><td>+20000</td></tr>
+  <tr><td>🇪🇨 Ecuador <span class="ow2">Laina</span></td><td>+25000</td></tr>
+  <tr><td>🇩🇿 Algeria <span class="ow2">Brookey</span></td><td>+30000</td></tr>
+  <tr><td>🇦🇹 Austria <span class="ow2">Issy 2</span></td><td>+30000</td></tr>
+  <tr><td>🇨🇩 Congo DR <span class="ow2">Jem</span></td><td>+50000</td></tr>
+  <tr><td>🇨🇼 Curaçao <span class="ow2">Zoe</span></td><td>+100000</td></tr>
+</table></div>
+<div class="src">Source: LiveScore Bet, FourFourTwo, Yahoo Sports — 23 Jun 2026. American odds format. Odds shift constantly.</div>
+</div>
+
+<!-- ═══ BOOT & CARDS ═══ -->
+<div id="boot" class="pg">
+<div class="sl">Golden Boot — leaders after matchday 2</div>
+<div class="cb">
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Lionel Messi</div><div class="bnt">🇦🇷 Argentina · <strong style="color:var(--gold)">Issy 2</strong></div></div><div class="bgo">5 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Kylian Mbappé</div><div class="bnt">🇫🇷 France · <strong style="color:var(--gold)">Meg</strong></div></div><div class="bgo">4 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Erling Haaland</div><div class="bnt">🇳🇴 Norway · <strong style="color:var(--gold)">Laina</strong></div></div><div class="bgo">4 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Jonathan David</div><div class="bnt">🇨🇦 Canada · <strong style="color:var(--gold)">Jenna</strong></div></div><div class="bgo">3 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Deniz Undav</div><div class="bnt">🇩🇪 Germany · <strong style="color:var(--gold)">Lia</strong></div></div><div class="bgo">3 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Folarin Balogun</div><div class="bnt">🇺🇸 USA · <strong style="color:var(--gold)">Tia</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Kai Havertz</div><div class="bnt">🇩🇪 Germany · <strong style="color:var(--gold)">Lia</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Yasin Ayari</div><div class="bnt">🇸🇪 Sweden · no sweep owner</div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Cody Gakpo</div><div class="bnt">🇳🇱 Netherlands · <strong style="color:var(--gold)">Shaz</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Brian Brobbey</div><div class="bnt">🇳🇱 Netherlands · <strong style="color:var(--gold)">Shaz</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Crysencio Summerville</div><div class="bnt">🇳🇱 Netherlands · <strong style="color:var(--gold)">Shaz</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Vinicius Jr</div><div class="bnt">🇧🇷 Brazil · <strong style="color:var(--gold)">Dobby</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Mikel Oyarzabal</div><div class="bnt">🇪🇸 Spain · <strong style="color:var(--gold)">Ash</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Mohamed Salah</div><div class="bnt">🇪🇬 Egypt · <strong style="color:var(--gold)">Shaz</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Maximilian Araújo</div><div class="bnt">🇺🇾 Uruguay · <strong style="color:var(--gold)">Brookey</strong></div></div><div class="bgo">2 goals</div></div>
+  <div class="br"><div class="brk2">⚽</div><div><div class="bna">Ismael Saibari</div><div class="bnt">🇲🇦 Morocco · <strong style="color:var(--gold)">T</strong></div></div><div class="bgo">2 goals</div></div>
+</div>
+<div class="src" style="margin-bottom:14px">⭐ Messi now holds the all-time WC scoring record with 18 goals (breaking Klose's 16). Source: FourFourTwo, ESPN, Yahoo Sports, whereig.com — 23 Jun 2026</div>
+
+<div class="sl" style="padding-top:8px">Notable cards</div>
+<div class="cb">
+  <div class="ms">Match 1 — Mexico 2–0 South Africa</div>
+  <div class="str"><span class="stl">Sithole (South Africa — <strong style="color:var(--gold)">Issy W</strong>)</span><span class="stv"><span class="rc2"></span> Red</span></div>
+  <div class="str"><span class="stl">T. Zwane (South Africa — <strong style="color:var(--gold)">Issy W</strong>)</span><span class="stv"><span class="rc2"></span> Red · 84'</span></div>
+  <div class="str"><span class="stl">C. Montes (Mexico)</span><span class="stv"><span class="rc2"></span> Red · 90+2'</span></div>
+</div>
+<div class="cb">
+  <div class="ms">Match 14 — Canada 6–0 Qatar</div>
+  <div class="str"><span class="stl">Qatar player — <strong style="color:var(--gold)">Cami</strong></span><span class="stv"><span class="rc2"></span> Red (Qatar reduced to 10 men)</span></div>
+</div>
+<div class="src">3 reds in match 1 is a World Cup record. Source: Fox Sports, CBS Sports, FourFourTwo.</div>
+</div>
+
+</div>
+<div class="ft">Hawks World Cup 2026 Sweep &nbsp;·&nbsp; All times AEST &nbsp;·&nbsp; Message "update scores" to refresh<br>Sources: Yahoo Sports · CBS Sports · ESPN · Fox Sports · FourFourTwo · NBC Sports · FIFA.com · LiveScore</div>
+</div>
+<script>
+function show(id,el){
+  document.querySelectorAll('.pg').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  el.classList.add('active');
+}
+</script>
+</body>
+</html>
